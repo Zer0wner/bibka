@@ -3,277 +3,738 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alex Gym — Фитнес клуб</title>
+  <title>ALEX GYM — Фитнес клуб в центре Саратова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header>
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">ALEX<span>GYM</span></div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header id="header">
     <nav class="navbar">
-      <div class="logo">Alex<span>Gym</span></div>
-      <ul class="nav-links">
-        <li><a href="#about">О нас</a></li>
+      <a href="#hero" class="logo">ALEX<span>GYM</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О клубе</a></li>
         <li><a href="#services">Услуги</a></li>
-        <li><a href="#schedule">Расписание</a></li>
+        <li><a href="#classes">Занятия</a></li>
         <li><a href="#pricing">Цены</a></li>
+        <li><a href="#trainers">Тренеры</a></li>
         <li><a href="#contact">Контакты</a></li>
       </ul>
+      <a href="tel:+78452338936" class="nav-cta">+7 (8452) 33-89-36</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
     </nav>
   </header>
 
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">О клубе</a></li>
+      <li><a href="#services" class="mobile-link">Услуги</a></li>
+      <li><a href="#classes" class="mobile-link">Занятия</a></li>
+      <li><a href="#pricing" class="mobile-link">Цены</a></li>
+      <li><a href="#trainers" class="mobile-link">Тренеры</a></li>
+      <li><a href="#contact" class="mobile-link">Контакты</a></li>
+    </ul>
+    <a href="tel:+78452338936" class="btn btn-primary">Позвонить</a>
+  </div>
+
   <!-- HERO -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Твой путь к<br/><span>идеальному телу</span></h1>
-      <p>Профессиональные тренеры, современное оборудование и атмосфера победы</p>
-      <a href="#pricing" class="btn">Начать сейчас</a>
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="particles" id="particles"></div>
     </div>
+    <div class="hero-content container">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Саратов, ТЦ «Ирис», 5 этаж
+      </div>
+      <h1 class="hero-title reveal">
+        Стань лучшей<br/>версией <span class="gradient-text">себя</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Профессиональное оборудование Technogym & Nautilus, панорамный вид на центр города, персональные тренеры и 30+ групповых программ
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#pricing" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Начать сейчас
+        </a>
+        <a href="#about" class="btn btn-ghost btn-lg">
+          Узнать больше
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="2000">0</span><span>+</span>
+          <span class="stat-label">Клиентов</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="30">0</span><span>+</span>
+          <span class="stat-label">Программ</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="1000">0</span><span>м²</span>
+          <span class="stat-label">Площадь</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span>24</span><span>/</span><span>7</span>
+          <span class="stat-label">Работаем</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
   </section>
 
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Кардиозона</span><span class="sep">✦</span>
+      <span>Силовые тренажёры</span><span class="sep">✦</span>
+      <span>Групповые занятия</span><span class="sep">✦</span>
+      <span>Персональный тренинг</span><span class="sep">✦</span>
+      <span>Бокс и единоборства</span><span class="sep">✦</span>
+      <span>Йога и пилатес</span><span class="sep">✦</span>
+      <span>Хамам</span><span class="sep">✦</span>
+      <span>Панорамный вид</span><span class="sep">✦</span>
+      <span>Technogym</span><span class="sep">✦</span>
+      <span>Nautilus</span><span class="sep">✦</span>
+      <span>Кардиозона</span><span class="sep">✦</span>
+      <span>Силовые тренажёры</span><span class="sep">✦</span>
+      <span>Групповые занятия</span><span class="sep">✦</span>
+      <span>Персональный тренинг</span><span class="sep">✦</span>
+      <span>Бокс и единоборства</span><span class="sep">✦</span>
+      <span>Йога и пилатес</span><span class="sep">✦</span>
+      <span>Хамам</span><span class="sep">✦</span>
+      <span>Панорамный вид</span><span class="sep">✦</span>
+      <span>Technogym</span><span class="sep">✦</span>
+      <span>Nautilus</span><span class="sep">✦</span>
+    </div>
+  </div>
+
   <!-- ABOUT -->
-  <section id="about" class="section about">
+  <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title">О нас</h2>
-      <div class="about-grid">
-        <div class="about-card">
-          <div class="about-icon">🏋️</div>
-          <h3>1000+ м² площади</h3>
-          <p>Огромный зал с профессиональным оборудованием мировых брендов</p>
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700&q=85" alt="Alex Gym зал" />
+            <div class="about-img-badge">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div>
+                <strong>5 лет</strong>
+                <span>на рынке</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=85" alt="Тренировка" />
+          </div>
         </div>
-        <div class="about-card">
-          <div class="about-icon">👨‍💼</div>
-          <h3>15 тренеров</h3>
-          <p>Сертифицированные специалисты с опытом от 5 лет</p>
-        </div>
-        <div class="about-card">
-          <div class="about-icon">⭐</div>
-          <h3>5 лет на рынке</h3>
-          <p>Более 2000 довольных клиентов, достигших своих целей</p>
-        </div>
-        <div class="about-card">
-          <div class="about-icon">🕐</div>
-          <h3>Работаем 24/7</h3>
-          <p>Тренируйся в любое удобное время, без ограничений</p>
+        <div class="about-text reveal">
+          <div class="section-eyebrow">О нас</div>
+          <h2 class="section-title left">Фитнес клуб<br/>в <span class="gradient-text">сердце</span> Саратова</h2>
+          <p class="about-desc">ALEX GYM — это современный фитнес-клуб на 5-м этаже ТЦ «Ирис» с панорамным видом на центр города. Мы объединяем профессиональное оборудование мировых брендов и атмосферу, в которой хочется возвращаться снова и снова.</p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div>
+                <strong>Оборудование мирового класса</strong>
+                <span>Technogym, Impulse Fitness, Nautilus</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 10-16 0"/></svg>
+              </div>
+              <div>
+                <strong>Сертифицированные тренеры</strong>
+                <span>Индивидуальный подход к каждому</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <strong>Работаем 24/7</strong>
+                <span>Тренируйся в любое время</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+              <div>
+                <strong>Панорамный вид</strong>
+                <span>5-й этаж с видом на центр города</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Записаться на пробное занятие</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- SERVICES -->
-  <section id="services" class="section services">
+  <section id="services" class="section section-dark">
     <div class="container">
-      <h2 class="section-title">Наши услуги</h2>
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Инфраструктура</div>
+        <h2 class="section-title">Всё для вашего<br/><span class="gradient-text">результата</span></h2>
+      </div>
       <div class="services-grid">
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Силовые тренировки" />
-          <div class="service-info">
-            <h3>Силовые тренировки</h3>
-            <p>Наращивание мышечной массы и развитие силы под руководством опытных тренеров</p>
+        <div class="service-card reveal" style="--i:0">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M4 12l4-4M4 12l4 4"/></svg>
+          </div>
+          <h3>Кардиозона</h3>
+          <p>Беговые дорожки, эллипсы, велосипеды и степперы с панорамным видом на центр Саратова</p>
+          <div class="service-tags">
+            <span>Беговые дорожки</span>
+            <span>Эллипсы</span>
+            <span>Степперы</span>
           </div>
         </div>
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&q=80" alt="Кардио" />
-          <div class="service-info">
-            <h3>Кардио зона</h3>
-            <p>Беговые дорожки, велосипеды, эллипсы — всё для сжигания калорий</p>
+        <div class="service-card reveal" style="--i:1">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4v16M18 4v16M6 12h12M2 6h4M18 6h4M2 18h4M18 18h4"/></svg>
+          </div>
+          <h3>Силовая зона</h3>
+          <p>Профессиональные тренажёры Technogym, Impulse Fitness, Nautilus и зона свободных весов</p>
+          <div class="service-tags">
+            <span>Technogym</span>
+            <span>Nautilus</span>
+            <span>Свободные веса</span>
           </div>
         </div>
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&q=80" alt="Йога" />
-          <div class="service-info">
-            <h3>Йога и стретчинг</h3>
-            <p>Гибкость, баланс и внутренняя гармония с профессиональными инструкторами</p>
+        <div class="service-card reveal" style="--i:2">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Групповые занятия</h3>
+          <p>30+ программ: аэробика, йога, пилатес, зумба, HIIT, фитбол, шейпинг и многое другое</p>
+          <div class="service-tags">
+            <span>Йога</span>
+            <span>Пилатес</span>
+            <span>Зумба</span>
           </div>
         </div>
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=400&q=80" alt="Бокс" />
-          <div class="service-info">
-            <h3>Бокс и единоборства</h3>
-            <p>Секция бокса, MMA и самообороны для взрослых и детей</p>
+        <div class="service-card reveal" style="--i:3">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12l2.5 2.5L16 9"/></svg>
+          </div>
+          <h3>Бокс и единоборства</h3>
+          <p>Специализированный зал с боксёрскими мешками, секции бокса, рукопашного боя и самообороны</p>
+          <div class="service-tags">
+            <span>Бокс</span>
+            <span>Рукопашный бой</span>
+            <span>Самооборона</span>
           </div>
         </div>
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Персональный тренинг" />
-          <div class="service-info">
-            <h3>Персональный тренинг</h3>
-            <p>Индивидуальная программа, составленная специально под ваши цели</p>
+        <div class="service-card reveal" style="--i:4">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Персональный тренинг</h3>
+          <p>Индивидуальная программа с учётом ваших целей, генетики и состояния здоровья. Рекомендации по питанию</p>
+          <div class="service-tags">
+            <span>Программа питания</span>
+            <span>Контроль техники</span>
           </div>
         </div>
-        <div class="service-card">
-          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&q=80" alt="Групповые занятия" />
-          <div class="service-info">
-            <h3>Групповые занятия</h3>
-            <p>Зумба, аэробика, HIIT — динамичные тренировки в команде</p>
+        <div class="service-card reveal" style="--i:5">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+          </div>
+          <h3>Раздевалки & Хамам</h3>
+          <p>Просторные раздевалки с помещениями под хамам — идеальное расслабление после тренировки</p>
+          <div class="service-tags">
+            <span>Хамам</span>
+            <span>Душевые</span>
+            <span>Шкафчики</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SCHEDULE -->
-  <section id="schedule" class="section schedule">
+  <!-- CLASSES -->
+  <section id="classes" class="section">
     <div class="container">
-      <h2 class="section-title">Расписание</h2>
-      <div class="schedule-table-wrapper">
-        <table class="schedule-table">
-          <thead>
-            <tr>
-              <th>Время</th>
-              <th>Пн / Ср / Пт</th>
-              <th>Вт / Чт</th>
-              <th>Сб / Вс</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>07:00</td>
-              <td>Утренняя йога</td>
-              <td>Стретчинг</td>
-              <td>Открытый зал</td>
-            </tr>
-            <tr>
-              <td>09:00</td>
-              <td>Силовой тренинг</td>
-              <td>Кардио HIIT</td>
-              <td>Бокс для начинающих</td>
-            </tr>
-            <tr>
-              <td>12:00</td>
-              <td>Открытый зал</td>
-              <td>Открытый зал</td>
-              <td>Групповая аэробика</td>
-            </tr>
-            <tr>
-              <td>17:00</td>
-              <td>Групповой фитнес</td>
-              <td>Персональный тренинг</td>
-              <td>Открытый зал</td>
-            </tr>
-            <tr>
-              <td>19:00</td>
-              <td>Бокс / MMA</td>
-              <td>Зумба</td>
-              <td>Вечерняя йога</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Расписание</div>
+        <h2 class="section-title">Групповые<br/><span class="gradient-text">программы</span></h2>
+      </div>
+      <div class="classes-filter reveal">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="cardio">Кардио</button>
+        <button class="filter-btn" data-filter="strength">Силовые</button>
+        <button class="filter-btn" data-filter="yoga">Йога/Пилатес</button>
+        <button class="filter-btn" data-filter="dance">Танцы</button>
+        <button class="filter-btn" data-filter="fight">Единоборства</button>
+      </div>
+      <div class="classes-grid" id="classesGrid">
+        <div class="class-card" data-cat="cardio">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&q=80" alt="Кардио HIIT" />
+            <span class="class-level level-hard">Интенсивно</span>
+          </div>
+          <div class="class-info">
+            <h4>Кардио HIIT</h4>
+            <p>Высокоинтенсивные интервальные тренировки для сжигания жира</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 45 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 15 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="yoga">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&q=80" alt="Йога" />
+            <span class="class-level level-easy">Для всех</span>
+          </div>
+          <div class="class-info">
+            <h4>Йога</h4>
+            <p>Гармония тела и разума, гибкость и внутреннее равновесие</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 60 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 20 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="strength">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&q=80" alt="Body Sculpt" />
+            <span class="class-level level-medium">Средне</span>
+          </div>
+          <div class="class-info">
+            <h4>Body Sculpt</h4>
+            <p>Моделирование фигуры с помощью силовых упражнений и отягощений</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 50 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 18 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="dance">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?w=500&q=80" alt="Зумба" />
+            <span class="class-level level-easy">Для всех</span>
+          </div>
+          <div class="class-info">
+            <h4>Зумба</h4>
+            <p>Энергичные латиноамериканские танцы — весело и эффективно</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 55 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 25 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="fight">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=500&q=80" alt="Бокс" />
+            <span class="class-level level-hard">Интенсивно</span>
+          </div>
+          <div class="class-info">
+            <h4>Бокс</h4>
+            <p>Техника ударов, работа с мешком, координация и выносливость</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 60 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 12 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="yoga">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1601925228358-5d4b74d2c8e6?w=500&q=80" alt="Пилатес" />
+            <span class="class-level level-easy">Для всех</span>
+          </div>
+          <div class="class-info">
+            <h4>Пилатес</h4>
+            <p>Укрепление кора, коррекция осанки, глубокая проработка мышц</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 55 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 15 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="cardio">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=500&q=80" alt="Степ-аэробика" />
+            <span class="class-level level-medium">Средне</span>
+          </div>
+          <div class="class-info">
+            <h4>Степ-аэробика</h4>
+            <p>Классика фитнеса: ритмичная работа со степ-платформой</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 45 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 20 чел</span>
+            </div>
+          </div>
+        </div>
+        <div class="class-card" data-cat="strength">
+          <div class="class-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80" alt="Калланетика" />
+            <span class="class-level level-medium">Средне</span>
+          </div>
+          <div class="class-info">
+            <h4>Калланетика</h4>
+            <p>Глубокие статические упражнения для стройности и тонуса</p>
+            <div class="class-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 60 мин</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> до 18 чел</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- PRICING -->
-  <section id="pricing" class="section pricing">
+  <section id="pricing" class="section section-dark">
     <div class="container">
-      <h2 class="section-title">Цены и абонементы</h2>
-      <div class="pricing-grid">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Абонементы</div>
+        <h2 class="section-title">Выбери свой<br/><span class="gradient-text">тариф</span></h2>
+      </div>
+      <div class="pricing-toggle reveal">
+        <span class="toggle-label active" id="monthlyLabel">Месячный</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="annualToggle" />
+          <span class="toggle-track"></span>
+        </label>
+        <span class="toggle-label" id="annualLabel">Годовой <span class="save-badge">Выгоднее</span></span>
+      </div>
+      <div class="pricing-grid reveal">
         <div class="price-card">
-          <div class="price-badge">Старт</div>
-          <div class="price-amount">1 500 <span>₽/мес</span></div>
-          <ul class="price-features">
-            <li>✓ Доступ в тренажёрный зал</li>
-            <li>✓ Кардио зона</li>
-            <li>✓ Раздевалки и душ</li>
-            <li>✗ Групповые занятия</li>
-            <li>✗ Персональный тренер</li>
+          <div class="price-header">
+            <h3>Базовый</h3>
+            <p>Для тех, кто только начинает</p>
+          </div>
+          <div class="price-amount">
+            <span class="price-val" data-monthly="1400" data-annual="800">1 400</span>
+            <span class="price-period">₽/мес</span>
+          </div>
+          <ul class="price-list">
+            <li class="ok">Тренажёрный зал</li>
+            <li class="ok">Кардиозона</li>
+            <li class="ok">Раздевалки и хамам</li>
+            <li class="ok">Доступ 24/7</li>
+            <li class="no">Групповые занятия</li>
+            <li class="no">Персональный тренер</li>
           </ul>
-          <a href="#contact" class="btn btn-outline">Выбрать</a>
+          <a href="#contact" class="btn btn-outline w-full">Записаться</a>
         </div>
-        <div class="price-card popular">
-          <div class="price-badge">Популярный</div>
-          <div class="price-amount">2 900 <span>₽/мес</span></div>
-          <ul class="price-features">
-            <li>✓ Доступ в тренажёрный зал</li>
-            <li>✓ Кардио зона</li>
-            <li>✓ Раздевалки и душ</li>
-            <li>✓ Групповые занятия</li>
-            <li>✗ Персональный тренер</li>
+        <div class="price-card featured">
+          <div class="price-popular">Популярный</div>
+          <div class="price-header">
+            <h3>Стандарт</h3>
+            <p>Всё необходимое для результата</p>
+          </div>
+          <div class="price-amount">
+            <span class="price-val" data-monthly="2100" data-annual="1200">2 100</span>
+            <span class="price-period">₽/мес</span>
+          </div>
+          <ul class="price-list">
+            <li class="ok">Тренажёрный зал</li>
+            <li class="ok">Кардиозона</li>
+            <li class="ok">Раздевалки и хамам</li>
+            <li class="ok">Доступ 24/7</li>
+            <li class="ok">Групповые занятия</li>
+            <li class="no">Персональный тренер</li>
           </ul>
-          <a href="#contact" class="btn">Выбрать</a>
+          <a href="#contact" class="btn btn-primary w-full">Записаться</a>
         </div>
         <div class="price-card">
-          <div class="price-badge">Премиум</div>
-          <div class="price-amount">4 900 <span>₽/мес</span></div>
-          <ul class="price-features">
-            <li>✓ Доступ в тренажёрный зал</li>
-            <li>✓ Кардио зона</li>
-            <li>✓ Раздевалки и душ</li>
-            <li>✓ Групповые занятия</li>
-            <li>✓ 4 занятия с тренером</li>
+          <div class="price-header">
+            <h3>Премиум</h3>
+            <p>Максимальный результат</p>
+          </div>
+          <div class="price-amount">
+            <span class="price-val" data-monthly="3900" data-annual="2200">3 900</span>
+            <span class="price-period">₽/мес</span>
+          </div>
+          <ul class="price-list">
+            <li class="ok">Тренажёрный зал</li>
+            <li class="ok">Кардиозона</li>
+            <li class="ok">Раздевалки и хамам</li>
+            <li class="ok">Доступ 24/7</li>
+            <li class="ok">Групповые занятия</li>
+            <li class="ok">4 занятия с тренером</li>
           </ul>
-          <a href="#contact" class="btn btn-outline">Выбрать</a>
+          <a href="#contact" class="btn btn-outline w-full">Записаться</a>
+        </div>
+      </div>
+      <p class="pricing-note reveal">Разовое посещение — от 300 ₽. Действуют скидки для льготных категорий. Оплата: наличные, карты, СБП, рассрочка.</p>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section id="trainers" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Команда</div>
+        <h2 class="section-title">Наши<br/><span class="gradient-text">тренеры</span></h2>
+      </div>
+      <div class="trainers-grid">
+        <div class="trainer-card reveal" style="--i:0">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=400&q=80" alt="Тренер" />
+            <div class="trainer-socials">
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Telegram">TG</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Александр Дмитриев</h4>
+            <span class="trainer-role">Силовые тренировки, персональный тренинг</span>
+            <div class="trainer-exp">8 лет опыта</div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" style="--i:1">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&q=80" alt="Тренер" />
+            <div class="trainer-socials">
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Telegram">TG</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Мария Соколова</h4>
+            <span class="trainer-role">Йога, пилатес, стретчинг</span>
+            <div class="trainer-exp">6 лет опыта</div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" style="--i:2">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&q=80" alt="Тренер" />
+            <div class="trainer-socials">
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Telegram">TG</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Дмитрий Волков</h4>
+            <span class="trainer-role">Бокс, рукопашный бой, самооборона</span>
+            <div class="trainer-exp">10 лет опыта</div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" style="--i:3">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1609899464726-209913a59a73?w=400&q=80" alt="Тренер" />
+            <div class="trainer-socials">
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Telegram">TG</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Анна Петрова</h4>
+            <span class="trainer-role">Групповые программы, зумба, аэробика</span>
+            <div class="trainer-exp">5 лет опыта</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-glow"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2>Первая тренировка —<br/><span class="gradient-text">бесплатно!</span></h2>
+        <p>Запишись прямо сейчас и приходи на бесплатное пробное занятие в любое удобное время</p>
+        <div class="cta-actions">
+          <a href="tel:+78452338936" class="btn btn-primary btn-lg">Позвонить</a>
+          <a href="#contact" class="btn btn-ghost btn-lg">Оставить заявку</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section contact">
+  <section id="contact" class="section section-dark">
     <div class="container">
-      <h2 class="section-title">Контакты</h2>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <div class="contact-item">
-            <span class="contact-icon">📍</span>
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Связь</div>
+        <h2 class="section-title">Запишитесь<br/><span class="gradient-text">сейчас</span></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
             <div>
               <strong>Адрес</strong>
-              <p>ул. Спортивная, 42, Москва</p>
+              <p>г. Саратов, ТЦ «Ирис», пр-кт Столыпина 35 / ул. Дзержинского 24, 5 этаж</p>
             </div>
           </div>
-          <div class="contact-item">
-            <span class="contact-icon">📞</span>
+          <div class="contact-card">
+            <div class="contact-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
             <div>
-              <strong>Телефон</strong>
-              <p>+7 (495) 123-45-67</p>
+              <strong>Телефоны</strong>
+              <p><a href="tel:+78452338936">+7 (8452) 33-89-36</a></p>
+              <p><a href="tel:+79271285949">+7 (927) 128-59-49</a></p>
             </div>
           </div>
-          <div class="contact-item">
-            <span class="contact-icon">✉️</span>
-            <div>
-              <strong>Email</strong>
-              <p>info@alexgym.ru</p>
+          <div class="contact-card">
+            <div class="contact-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
             </div>
-          </div>
-          <div class="contact-item">
-            <span class="contact-icon">🕐</span>
             <div>
               <strong>Режим работы</strong>
-              <p>Ежедневно, 24 часа</p>
+              <p>Ежедневно, <span class="highlight">24 часа в сутки</span></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon-wrap">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div>
+              <strong>Мы в соцсетях</strong>
+              <div class="social-row">
+                <a href="#" class="social-btn">VK</a>
+                <a href="#" class="social-btn">Telegram</a>
+                <a href="#" class="social-btn">Instagram</a>
+              </div>
             </div>
           </div>
         </div>
-        <form class="contact-form">
+        <form class="contact-form reveal" id="contactForm">
           <h3>Записаться на пробное занятие</h3>
-          <input type="text" placeholder="Ваше имя" required />
-          <input type="tel" placeholder="Номер телефона" required />
-          <select>
-            <option value="">Выберите направление</option>
-            <option>Силовые тренировки</option>
-            <option>Кардио</option>
-            <option>Йога / стретчинг</option>
-            <option>Бокс / единоборства</option>
-            <option>Персональный тренинг</option>
-          </select>
-          <button type="submit" class="btn">Отправить заявку</button>
+          <p class="form-sub">Оставьте заявку — мы свяжемся в течение 15 минут</p>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Имя</label>
+              <input type="text" placeholder="Ваше имя" required />
+            </div>
+            <div class="form-group">
+              <label>Телефон</label>
+              <input type="tel" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Направление</label>
+            <select required>
+              <option value="">Выберите направление</option>
+              <option>Силовые тренировки</option>
+              <option>Кардио</option>
+              <option>Йога / пилатес</option>
+              <option>Бокс / единоборства</option>
+              <option>Групповые занятия</option>
+              <option>Персональный тренинг</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Комментарий</label>
+            <textarea placeholder="Расскажите о своих целях (необязательно)" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Отправить заявку
+          </button>
+          <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
         </form>
       </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer>
+  <footer class="footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="logo">Alex<span>Gym</span></div>
-        <p>© 2024 Alex Gym. Все права защищены.</p>
-        <div class="social-links">
-          <a href="#">VK</a>
-          <a href="#">Telegram</a>
-          <a href="#">Instagram</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">ALEX<span>GYM</span></div>
+          <p>Фитнес клуб в центре Саратова. Ваш результат — наша цель.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="VK">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14C20.67 22 22 20.67 22 15.07V8.93C22 3.33 20.67 2 15.07 2zm3.08 13.5h-1.44c-.54 0-.71-.43-1.68-1.41-.85-.83-1.22-.94-1.43-.94-.29 0-.37.08-.37.48v1.28c0 .35-.11.56-1.03.56-1.52 0-3.2-.92-4.38-2.64C6.38 10.5 6 8.9 6 8.55c0-.21.08-.4.48-.4h1.44c.36 0 .5.16.64.54.7 2.03 1.87 3.8 2.36 3.8.18 0 .26-.08.26-.54v-2.1c-.06-1-.58-1.08-.58-1.44 0-.17.14-.35.36-.35h2.26c.3 0 .41.16.41.51v2.74c0 .3.14.4.22.4.18 0 .34-.1.68-.44 1.05-1.18 1.8-2.99 1.8-2.99.1-.21.27-.4.63-.4h1.44c.43 0 .53.22.43.51-.18.83-1.93 3.31-1.93 3.31-.15.25-.21.36 0 .64.15.21.65.65.98 1.04.62.7 1.1 1.29 1.22 1.7.14.4-.07.6-.47.6z"/></svg>
+            </a>
+            <a href="#" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.93 7.02l-1.68 7.93c-.13.57-.46.71-.93.44l-2.57-1.89-1.24 1.19c-.14.14-.25.25-.51.25l.18-2.58 4.7-4.25c.2-.18-.05-.28-.32-.1L8.1 14.54l-2.52-.79c-.55-.17-.56-.55.11-.81l9.85-3.8c.46-.17.86.11.71.78z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Навигация</h5>
+          <ul>
+            <li><a href="#about">О клубе</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#classes">Занятия</a></li>
+            <li><a href="#pricing">Цены</a></li>
+            <li><a href="#trainers">Тренеры</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Услуги</h5>
+          <ul>
+            <li><a href="#">Персональный тренинг</a></li>
+            <li><a href="#">Групповые занятия</a></li>
+            <li><a href="#">Кардиозона</a></li>
+            <li><a href="#">Бокс</a></li>
+            <li><a href="#">Йога и пилатес</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Контакты</h5>
+          <ul>
+            <li><a href="tel:+78452338936">+7 (8452) 33-89-36</a></li>
+            <li><a href="tel:+79271285949">+7 (927) 128-59-49</a></li>
+            <li><a href="#">alexgym.pro</a></li>
+            <li><span>ТЦ «Ирис», 5 этаж</span></li>
+            <li><span>Саратов, пр-кт Столыпина 35</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ALEX GYM. Все права защищены.</p>
+        <div class="footer-legal">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Правила клуба</a>
         </div>
       </div>
     </div>
   </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" aria-label="Наверх">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <div class="modal-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h3>Заявка принята!</h3>
+      <p>Мы свяжемся с вами в течение 15 минут для подтверждения записи</p>
+      <button class="btn btn-primary" id="modalClose">Отлично!</button>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
